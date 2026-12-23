@@ -1,0 +1,42 @@
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Dependencias
+node_modules/
+
+# Builds y compilación (Astro, Vite, TypeScript)
+dist/
+dist-ssr/
+.astro/
+*.tsbuildinfo
+*.local
+
+# Archivos subidos en desarrollo local (imágenes antes de usar R2)
+uploads/
+
+# Logs y depuración
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editores e IDEs
+.vscode/
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Sistema operativo (macOS y Windows)
+.DS_Store
+Thumbs.db
+Desktop.ini
