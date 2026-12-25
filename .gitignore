@@ -40,3 +40,6 @@ lerna-debug.log*
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Base de datos
+sql/
